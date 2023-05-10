@@ -1,1 +1,0 @@
-http://khds-c.iptime.org:18084/
